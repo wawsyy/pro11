@@ -8,3 +8,5 @@
 ## 2025-11-18 - feat(contract): add emergency pause functionality
 
 ## 2025-11-18 - feat(ui): implement error boundary components
+
+## 2025-11-18 - feat(contract): add multi-user support
