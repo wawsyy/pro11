@@ -26,3 +26,5 @@
 ## 2025-11-18 - feat(ui): add data export to CSV format
 
 ## 2025-11-18 - feat(contract): implement circuit breaker pattern
+
+## 2025-11-18 - feat(ui): add real-time collaboration features
