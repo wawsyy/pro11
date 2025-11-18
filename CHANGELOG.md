@@ -20,3 +20,5 @@
 ## 2025-11-18 - feat(contract): add audit trail for operations
 
 ## 2025-11-18 - feat(ui): implement drag-and-drop file upload
+
+## 2025-11-18 - feat(contract): add rate limiting for operations
