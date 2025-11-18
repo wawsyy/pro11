@@ -24,3 +24,5 @@
 ## 2025-11-18 - feat(contract): add rate limiting for operations
 
 ## 2025-11-18 - feat(ui): add data export to CSV format
+
+## 2025-11-18 - feat(contract): implement circuit breaker pattern
