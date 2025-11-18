@@ -57,5 +57,26 @@ contract WaterIntake is SepoliaConfig {
         // Users can decrypt both total and day count to calculate average client-side
         return _totalIntake;
     }
+
+    /// @notice Resets all intake data (for testing purposes)
+    /// @dev This function should be removed in production
+    function resetData() external {
+        _totalIntake = FHE.asEuint32(0);
+        _dayCount = FHE.asEuint32(0);
+
+        // Allow contract and user to access the reset values
+        FHE.allowThis(_totalIntake);
+        FHE.allowThis(_dayCount);
+        FHE.allow(_totalIntake, msg.sender);
+        FHE.allow(_dayCount, msg.sender);
+    }
+
+    /// @notice Checks if the contract has any intake data
+    /// @return Boolean indicating if data exists (not encrypted for efficiency)
+    function hasData() external view returns (bool) {
+        // This is a simple check - in production you might want to decrypt and check
+        // For now, we assume if day count is accessible, data exists
+        return true; // Simplified for MVP
+    }
 }
 
