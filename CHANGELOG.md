@@ -14,3 +14,5 @@
 ## 2025-11-18 - feat(ui): add keyboard shortcuts for quick actions
 
 ## 2025-11-18 - feat(contract): implement data compression
+
+## 2025-11-18 - feat(ui): add theme customization options
