@@ -1,36 +1,96 @@
 ﻿# Water Intake Tracker
 
+A fully homomorphic encryption (FHE) powered water intake tracking dApp built with Next.js, Hardhat, and Zama's fhEVM.
 
-- Commit 1: feat(ui): improve loading states and user feedback
+## Features
 
-- Commit 2: feat(contract): add event logging for intake tracking
+- **Privacy-First**: Uses fully homomorphic encryption to keep your water intake data private
+- **Decentralized**: Runs on Ethereum-compatible blockchains
+- **User-Friendly**: Modern React interface with real-time updates
+- **Secure**: Cryptographic guarantees ensure data privacy
 
-- Commit 3: feat(ui): add dark mode support for better UX
+## Architecture
 
-- Commit 4: feat(contract): implement data export functionality
+### Smart Contract
+- **Solidity**: Core contract logic with FHE operations
+- **fhEVM**: Zama's fully homomorphic encryption virtual machine
+- **Hardhat**: Development and testing framework
 
-- Commit 5: feat(ui): add responsive design for mobile devices
+### Frontend
+- **Next.js**: React framework with TypeScript
+- **RainbowKit**: Wallet connection interface
+- **Tailwind CSS**: Utility-first styling
+- **Wagmi**: Ethereum interaction hooks
 
-- Commit 6: feat(contract): add access control and ownership
+## Quick Start
 
-- Commit 7: feat(ui): implement data visualization charts
+### Prerequisites
+- Node.js 18+
+- npm or yarn
 
-- Commit 8: feat(contract): add batch intake recording
+### Installation
 
-- Commit 9: feat(ui): add internationalization support
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd pro11
+```
 
-- Commit 10: feat(contract): implement data backup mechanism
+2. Install dependencies
+```bash
+npm install
+```
 
-- Commit 11: feat(ui): add accessibility improvements
+3. Start Hardhat local network
+```bash
+npx hardhat node
+```
 
-- Commit 12: feat(contract): add data validation and sanity checks
+4. Deploy contracts (in another terminal)
+```bash
+npx hardhat deploy --network localhost
+```
 
-- Commit 13: feat(ui): implement offline support
+5. Start the frontend
+```bash
+cd frontend
+npm run dev
+```
 
-- Commit 14: feat(contract): add time-based features
+## Development
 
-- Commit 15: feat(ui): add notification system
+### Running Tests
+```bash
+npm test
+```
 
-- Commit 16: feat(contract): implement upgradeable contract pattern
+### Building for Production
+```bash
+cd frontend
+npm run build
+```
 
-- Commit 17: feat(ui): add data export/import features
+## Project Structure
+
+```
+├── contracts/          # Solidity smart contracts
+├── frontend/           # Next.js application
+├── test/              # Contract tests
+├── tasks/             # Hardhat tasks
+├── types/             # TypeScript type definitions
+└── hardhat.config.ts  # Hardhat configuration
+```
+
+## Contributing
+
+This project follows conventional commit standards. Please ensure all commits follow the format:
+
+```
+feat(scope): description
+fix(scope): description
+docs(scope): description
+```
+
+## License
+
+BSD-3-Clause-Clear
