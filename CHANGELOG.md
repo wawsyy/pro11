@@ -22,3 +22,5 @@
 ## 2025-11-18 - feat(ui): implement drag-and-drop file upload
 
 ## 2025-11-18 - feat(contract): add rate limiting for operations
+
+## 2025-11-18 - feat(ui): add data export to CSV format
