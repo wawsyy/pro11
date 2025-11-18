@@ -4,3 +4,5 @@
 ## 2025-11-18 - feat(contract): optimize gas usage in FHE operations
 
 ## 2025-11-18 - feat(ui): add progress indicators for data loading
+
+## 2025-11-18 - feat(contract): add emergency pause functionality
