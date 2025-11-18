@@ -6,3 +6,5 @@
 ## 2025-11-18 - feat(ui): add progress indicators for data loading
 
 ## 2025-11-18 - feat(contract): add emergency pause functionality
+
+## 2025-11-18 - feat(ui): implement error boundary components
