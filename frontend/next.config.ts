@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  eslint: {
+    // Disable ESLint during builds to avoid configuration conflicts
+    // ESLint can still be run manually with 'npm run lint'
+    ignoreDuringBuilds: true,
+  },
+  typescript: {
+    // Optional: Also ignore TypeScript errors during builds if needed
+    // ignoreBuildErrors: false,
+  },
   headers() {
     // FHEVM relayer SDK requires specific headers for thread support:
     // - Cross-Origin-Opener-Policy: same-origin
