@@ -198,6 +198,12 @@ export const useWaterIntake = (parameters: {
       return;
     }
 
+    // Validate intake value range
+    if (intake > 10000) {
+      setMessage("Intake value cannot exceed 10000ml per day");
+      return;
+    }
+
     setIsAdding(true);
     setMessage(`Adding ${intake}ml...`);
 
