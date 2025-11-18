@@ -16,3 +16,5 @@
 ## 2025-11-18 - feat(contract): implement data compression
 
 ## 2025-11-18 - feat(ui): add theme customization options
+
+## 2025-11-18 - feat(contract): add audit trail for operations
