@@ -10,3 +10,5 @@
 ## 2025-11-18 - feat(ui): implement error boundary components
 
 ## 2025-11-18 - feat(contract): add multi-user support
+
+## 2025-11-18 - feat(ui): add keyboard shortcuts for quick actions
